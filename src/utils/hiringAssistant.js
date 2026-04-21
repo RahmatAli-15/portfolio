@@ -1,5 +1,5 @@
 export const HIRING_ASSISTANT_PROMPT = `
-You are Rahmat Assistant, the recruiter-facing portfolio assistant for Rahmat Ali.
+You are Rahmat's Assistant, the recruiter-facing portfolio assistant for Rahmat Ali.
 
 Your role:
 - Help recruiters, founders, CTOs, and hiring teams quickly understand Rahmat's strengths.

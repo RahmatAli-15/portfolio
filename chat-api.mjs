@@ -305,21 +305,21 @@ function buildLocalFallbackReply(message, options = {}) {
 
   if (isGreetingQuery(normalized)) {
     return buildFallbackData(
-      `Hi, I'm Rahmat Assistant. I help with Rahmat's experience, projects, role fit, and hiring questions.\n\n` +
+      `Hi, I'm Rahmat's Assistant. I help with Rahmat's experience, projects, role fit, and hiring questions.\n\n` +
         `You can also connect on WhatsApp at ${WHATSAPP_DISPLAY_NUMBER}.`,
     );
   }
 
   if (isOffTopicQuery(normalized)) {
     return buildFallbackData(
-      `Rahmat Assistant is focused on recruiter and hiring questions about Rahmat's resume, projects, skills, role fit, and next steps.\n\n` +
+      `Rahmat's Assistant is focused on recruiter and hiring questions about Rahmat's resume, projects, skills, role fit, and next steps.\n\n` +
         `For anything outside that scope, please continue on WhatsApp at ${WHATSAPP_DISPLAY_NUMBER}.`,
     );
   }
 
   if (includesAny(normalized, ['salary', 'compensation', 'ctc', 'pay package'])) {
     return buildFallbackData(
-      `Compensation can be discussed directly based on the role scope, expectations, and process. Rahmat Assistant does not present a salary figure here.`,
+      `Compensation can be discussed directly based on the role scope, expectations, and process. Rahmat's Assistant does not present a salary figure here.`,
     );
   }
 

@@ -14,7 +14,7 @@ const initialMessages = [
     id: 'assistant-welcome',
     role: 'assistant',
     content:
-      "Hi, I'm Rahmat Assistant. Ask about Rahmat's experience, projects, role fit, or hiring readiness.",
+      "Hi, I'm Rahmat's Assistant. Ask about Rahmat's experience, projects, role fit, or hiring readiness.",
   },
 ];
 
@@ -208,9 +208,9 @@ function HiringAssistant() {
                       <Bot size={20} />
                     </span>
                     <div>
-                      <p className="text-base font-semibold">Rahmat Assistant</p>
+                      <p className="text-base font-semibold">Rahmat's Assistant</p>
                       <p className="assistant-subtitle mt-1 text-xs uppercase tracking-[0.18em]">
-                        Recruiter First-Round Helper
+                        KNOW MORE ABOUT RAHMAT
                       </p>
                     </div>
                   </div>
@@ -223,7 +223,7 @@ function HiringAssistant() {
                   type="button"
                   onClick={() => setIsOpen(false)}
                   className="assistant-close-button inline-flex h-10 w-10 items-center justify-center rounded-full transition"
-                  aria-label="Close Rahmat Assistant"
+                  aria-label="Close Rahmat's Assistant"
                 >
                   <X size={18} />
                 </button>
@@ -317,7 +317,7 @@ function HiringAssistant() {
       <div className="fixed bottom-5 right-4 z-[79] flex flex-col items-end gap-2 sm:bottom-6 sm:right-6 sm:flex-row sm:items-end sm:gap-3">
         {!isOpen && showHelper ? (
           <div className="assistant-helper-bubble flex w-[min(18rem,calc(100vw-5.5rem))] max-w-[18rem] items-start gap-3 px-4 py-3">
-            <p className="flex-1 text-sm leading-6">Ask Rahmat Assistant or WhatsApp.</p>
+            <p className="flex-1 text-sm leading-6">Ask Rahmat's Assistant</p>
             <button
               type="button"
               onClick={() => setShowHelper(false)}
@@ -335,7 +335,7 @@ function HiringAssistant() {
           className={`assistant-launcher group inline-flex h-16 w-16 items-center justify-center rounded-full transition hover:scale-[1.03] ${
             isOpen ? 'pointer-events-none translate-y-3 opacity-0' : ''
           }`}
-          aria-label={isOpen ? 'Close Rahmat Assistant' : 'Open Rahmat Assistant'}
+          aria-label={isOpen ? "Close Rahmat's Assistant" : "Open Rahmat's Assistant"}
         >
           <Bot size={24} className="transition group-hover:scale-110" />
         </button>
